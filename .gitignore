@@ -72,3 +72,6 @@ build/
 *.o
 .vscode/
 .idea/
+
+# Local secrets
+.env

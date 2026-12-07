@@ -1,9 +1,13 @@
 FROM ubuntu:22.04
 
 RUN apt-get update && \
-    apt-get install -y build-essential cmake libpqxx-dev && \
+    apt-get install -y --no-install-recommends \
+        build-essential cmake pkg-config libpqxx-dev && \
     rm -rf /var/lib/apt/lists/*
 
 WORKDIR /app
+COPY CMakeLists.txt ./
+COPY src ./src
+RUN cmake -S . -B build && cmake --build build
 
-# Application sources will be added in later weeks.
+CMD ["./build/sis"]
