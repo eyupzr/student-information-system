@@ -24,3 +24,14 @@ Week 1 - Project setup and planning.# student-information-system
 - `main`: stable releases
 - `develop`: integration branch
 - `feature/*`: one branch per feature, merged via Pull Request
+
+## Docker Hub
+Application image: https://hub.docker.com/r/eyupzr/sis-project-app
+
+## Quick Start
+```bash
+cp .env.example .env     # edit the password first
+./scripts/start.sh       # network, volume, PostgreSQL, application
+./scripts/status.sh      # show state
+./scripts/stop.sh        # remove containers and network (volume is kept)
+```
