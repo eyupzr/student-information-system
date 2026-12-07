@@ -18,7 +18,7 @@ student information using PostgreSQL and Docker.
 - Git and GitHub
 
 ## Project Status
-Week 1 - Project setup and planning.# student-information-system
+Week 2 - Docker and Bash orchestration done (start.sh, stop.sh, status.sh). Application features in progress.# student-information-system
 
 ## Branch Strategy
 - `main`: stable releases
