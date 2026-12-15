@@ -7,7 +7,12 @@ RUN apt-get update && \
 
 WORKDIR /app
 COPY CMakeLists.txt ./
+COPY include ./include
 COPY src ./src
+COPY tests ./tests
 RUN cmake -S . -B build && cmake --build build
 
-CMD ["./build/sis"]
+# "docker run IMAGE"            -> sis init
+# "docker run IMAGE list" etc.  -> runs that sis command
+ENTRYPOINT ["./build/sis"]
+CMD ["init"]
